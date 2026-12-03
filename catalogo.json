@@ -1,0 +1,518 @@
+[
+  {
+    "name": "Polo premium",
+    "cat": "Polos",
+    "img": "assets/1000246070.jpg",
+    "price": null
+  },
+  {
+    "name": "Polo BOSS verde",
+    "cat": "Polos",
+    "img": "assets/1000246073.jpg",
+    "price": 2490
+  },
+  {
+    "name": "Polo Psycho Bunny",
+    "cat": "Polos",
+    "img": "assets/1000246076.jpg",
+    "price": null
+  },
+  {
+    "name": "Polo premium",
+    "cat": "Polos",
+    "img": "assets/1000246079.jpg",
+    "price": null
+  },
+  {
+    "name": "Polo premium",
+    "cat": "Polos",
+    "img": "assets/1000246082.jpg",
+    "price": null
+  },
+  {
+    "name": "Polo Lacoste azul",
+    "cat": "Polos",
+    "img": "assets/1000246085.jpg",
+    "price": null
+  },
+  {
+    "name": "Polo premium",
+    "cat": "Polos",
+    "img": "assets/1000246088.jpg",
+    "price": null
+  },
+  {
+    "name": "Polo premium",
+    "cat": "Polos",
+    "img": "assets/1000246091.jpg",
+    "price": null
+  },
+  {
+    "name": "Polo premium",
+    "cat": "Polos",
+    "img": "assets/1000246094.jpg",
+    "price": null
+  },
+  {
+    "name": "HUGO Sneakers negros",
+    "cat": "Tenis",
+    "img": "assets/1000246097.jpg",
+    "price": 3690
+  },
+  {
+    "name": "BOSS x Porsche",
+    "cat": "Tenis",
+    "img": "assets/1000246100.jpg",
+    "price": null
+  },
+  {
+    "name": "Burberry Hero",
+    "cat": "Perfumes",
+    "img": "assets/1000246103.jpg",
+    "price": 1490
+  },
+  {
+    "name": "Lacoste Fragancias",
+    "cat": "Perfumes",
+    "img": "assets/1000246106.jpg",
+    "price": 1250
+  },
+  {
+    "name": "Versace negro y dorado",
+    "cat": "Perfumes",
+    "img": "assets/1000246109.jpg",
+    "price": null
+  },
+  {
+    "name": "Versace Pour Homme",
+    "cat": "Perfumes",
+    "img": "assets/1000246112.jpg",
+    "price": null
+  },
+  {
+    "name": "HUGO fragancia",
+    "cat": "Perfumes",
+    "img": "assets/1000246115.jpg",
+    "price": null
+  },
+  {
+    "name": "Accesorio premium",
+    "cat": "Accesorios",
+    "img": "assets/1000246118.jpg",
+    "price": null
+  },
+  {
+    "name": "Accesorio premium",
+    "cat": "Accesorios",
+    "img": "assets/1000246121.jpg",
+    "price": null
+  },
+  {
+    "name": "Accesorio premium",
+    "cat": "Accesorios",
+    "img": "assets/1000246124.jpg",
+    "price": null
+  },
+  {
+    "name": "Accesorio premium",
+    "cat": "Accesorios",
+    "img": "assets/1000246127.jpg",
+    "price": null
+  },
+  {
+    "name": "Accesorio premium",
+    "cat": "Accesorios",
+    "img": "assets/1000246130.jpg",
+    "price": null
+  },
+  {
+    "name": "Accesorio premium",
+    "cat": "Accesorios",
+    "img": "assets/1000246133.jpg",
+    "price": null
+  },
+  {
+    "name": "Accesorio premium",
+    "cat": "Accesorios",
+    "img": "assets/1000246136.jpg",
+    "price": null
+  },
+  {
+    "name": "Accesorio premium",
+    "cat": "Accesorios",
+    "img": "assets/1000246139.jpg",
+    "price": null
+  },
+  {
+    "name": "Colección RED",
+    "cat": "Galería",
+    "img": "assets/1000246140.jpg",
+    "price": null
+  },
+  {
+    "name": "Colección RED",
+    "cat": "Galería",
+    "img": "assets/1000246142.jpg",
+    "price": null
+  },
+  {
+    "name": "Colección RED",
+    "cat": "Galería",
+    "img": "assets/1000246405.jpg",
+    "price": null
+  },
+  {
+    "name": "Gymshark Shorts",
+    "cat": "Galería",
+    "img": "assets/1000246407.jpg",
+    "price": 990
+  },
+  {
+    "name": "Straps Gymshark",
+    "cat": "Accesorios",
+    "img": "assets/1000246409.jpg",
+    "price": 450
+  },
+  {
+    "name": "Top deportivo",
+    "cat": "Accesorios",
+    "img": "assets/1000246411.jpg",
+    "price": 900
+  },
+  {
+    "name": "Calcetas On pack",
+    "cat": "Accesorios",
+    "img": "assets/1000246413.jpg",
+    "price": 790
+  },
+  {
+    "name": "Shorts On Running",
+    "cat": "Shorts",
+    "img": "assets/1000246415.jpg",
+    "price": 1650
+  },
+  {
+    "name": "Gorra Monaco Racing",
+    "cat": "Gorras",
+    "img": "assets/1000246417.jpg",
+    "price": 1225
+  },
+  {
+    "name": "Gorra Dandy x Canelo",
+    "cat": "Gorras",
+    "img": "assets/1000246419.jpg",
+    "price": 1300
+  },
+  {
+    "name": "Gorra Alo negra",
+    "cat": "Gorras",
+    "img": "assets/1000246423.jpg",
+    "price": 2250
+  },
+  {
+    "name": "Gorra Rico o Muerto",
+    "cat": "Gorras",
+    "img": "assets/1000246425.jpg",
+    "price": 1170
+  },
+  {
+    "name": "Gorra Lululemon",
+    "cat": "Gorras",
+    "img": "assets/1000246427.jpg",
+    "price": 990
+  },
+  {
+    "name": "Gorra Amiri",
+    "cat": "Gorras",
+    "img": "assets/1000246429.jpg",
+    "price": null
+  },
+  {
+    "name": "Gorra premium",
+    "cat": "Gorras",
+    "img": "assets/1000246431.jpg",
+    "price": null
+  },
+  {
+    "name": "BOSS camiseta borgoña",
+    "cat": "Playeras",
+    "img": "assets/1000246433.jpg",
+    "price": 1200
+  },
+  {
+    "name": "Polo BOSS azul",
+    "cat": "Playeras",
+    "img": "assets/1000246435.jpg",
+    "price": 1970
+  },
+  {
+    "name": "HUGO camiseta",
+    "cat": "Playeras",
+    "img": "assets/1000246437.jpg",
+    "price": 1550
+  },
+  {
+    "name": "Lacoste camiseta azul",
+    "cat": "Playeras",
+    "img": "assets/1000246439.jpg",
+    "price": 1190
+  },
+  {
+    "name": "Lacoste camiseta blanca",
+    "cat": "Playeras",
+    "img": "assets/1000246441.jpg",
+    "price": 1190
+  },
+  {
+    "name": "AllSaints camiseta",
+    "cat": "Playeras",
+    "img": "assets/1000246443.jpg",
+    "price": 2190
+  },
+  {
+    "name": "Polo Moschino blanco",
+    "cat": "Polos",
+    "img": "assets/1000246445.jpg",
+    "price": 2320
+  },
+  {
+    "name": "BOSS polo negro azul",
+    "cat": "Polos",
+    "img": "assets/1000246447.jpg",
+    "price": 1970
+  },
+  {
+    "name": "BOSS polo negro",
+    "cat": "Polos",
+    "img": "assets/1000246449.jpg",
+    "price": 1750
+  },
+  {
+    "name": "BOSS polo slim fit",
+    "cat": "Polos",
+    "img": "assets/1000246451.jpg",
+    "price": 1750
+  },
+  {
+    "name": "Columbia camisa verde",
+    "cat": "Playeras",
+    "img": "assets/1000246453.jpg",
+    "price": 1550
+  },
+  {
+    "name": "Balmain camiseta negra",
+    "cat": "Playeras",
+    "img": "assets/1000246455.jpg",
+    "price": 4500
+  },
+  {
+    "name": "BOSS camiseta azul marino",
+    "cat": "Playeras",
+    "img": "assets/1000246457.jpg",
+    "price": 1690
+  },
+  {
+    "name": "BOSS polo negro",
+    "cat": "Playeras",
+    "img": "assets/1000246459.jpg",
+    "price": 2300
+  },
+  {
+    "name": "Essentials camiseta oversize",
+    "cat": "Playeras",
+    "img": "assets/1000246461.jpg",
+    "price": 1690
+  },
+  {
+    "name": "FATE cerezas",
+    "cat": "Playeras",
+    "img": "assets/1000246463.jpg",
+    "price": 950
+  },
+  {
+    "name": "HUGO camiseta vino",
+    "cat": "Playeras",
+    "img": "assets/1000246465.jpg",
+    "price": 1690
+  },
+  {
+    "name": "HUGO polo negro",
+    "cat": "Polos",
+    "img": "assets/1000246467.jpg",
+    "price": 2200
+  },
+  {
+    "name": "HUGO camiseta blanca",
+    "cat": "Playeras",
+    "img": "assets/1000246469.jpg",
+    "price": 1690
+  },
+  {
+    "name": "HUGO shorts negros",
+    "cat": "Shorts",
+    "img": "assets/1000246471.jpg",
+    "price": 1240
+  },
+  {
+    "name": "HUGO shorts oliva",
+    "cat": "Shorts",
+    "img": "assets/1000246473.jpg",
+    "price": 1240
+  },
+  {
+    "name": "Paxtyn jeans",
+    "cat": "Pantalones",
+    "img": "assets/1000246475.jpg",
+    "price": 2990
+  },
+  {
+    "name": "HUGO camisetas pack",
+    "cat": "Playeras",
+    "img": "assets/1000246477.jpg",
+    "price": 1690
+  },
+  {
+    "name": "FATE camisetas",
+    "cat": "Playeras",
+    "img": "assets/1000246479.jpg",
+    "price": 890
+  },
+  {
+    "name": "Burberry camiseta",
+    "cat": "Playeras",
+    "img": "assets/1000246481.jpg",
+    "price": 6500
+  },
+  {
+    "name": "Valentino set regalo",
+    "cat": "Perfumes",
+    "img": "assets/1000246483.jpg",
+    "price": 2890
+  },
+  {
+    "name": "YSL Y fragancia",
+    "cat": "Perfumes",
+    "img": "assets/1000246485.jpg",
+    "price": 2950
+  },
+  {
+    "name": "Armani Code set",
+    "cat": "Perfumes",
+    "img": "assets/1000246487.jpg",
+    "price": 2590
+  },
+  {
+    "name": "BOSS perfume set",
+    "cat": "Perfumes",
+    "img": "assets/1000246489.jpg",
+    "price": 2950
+  },
+  {
+    "name": "Versace Eros set",
+    "cat": "Perfumes",
+    "img": "assets/1000246491.jpg",
+    "price": 3490
+  },
+  {
+    "name": "Ariana Grande perfume",
+    "cat": "Perfumes",
+    "img": "assets/1000246493.jpg",
+    "price": 1150
+  },
+  {
+    "name": "Nike Air Force 1",
+    "cat": "Tenis",
+    "img": "assets/1000246495.jpg",
+    "price": 2600
+  },
+  {
+    "name": "Air Jordan 1",
+    "cat": "Tenis",
+    "img": "assets/1000246497.jpg",
+    "price": 1950
+  },
+  {
+    "name": "Yeezy Boost 350",
+    "cat": "Tenis",
+    "img": "assets/1000246500.jpg",
+    "price": 4790
+  },
+  {
+    "name": "Yeezy Boost blanco",
+    "cat": "Tenis",
+    "img": "assets/1000246502.jpg",
+    "price": 4790
+  },
+  {
+    "name": "On Cloud negro",
+    "cat": "Tenis",
+    "img": "assets/1000246504.jpg",
+    "price": 4490
+  },
+  {
+    "name": "On Cloud modelo gris",
+    "cat": "Tenis",
+    "img": "assets/1000246506.jpg",
+    "price": 4490
+  },
+  {
+    "name": "Valentino VL7N",
+    "cat": "Tenis",
+    "img": "assets/1000246528.jpg",
+    "price": 10990
+  },
+  {
+    "name": "Amiri tenis",
+    "cat": "Tenis",
+    "img": "assets/1000246530.jpg",
+    "price": null
+  },
+  {
+    "name": "Alo tenis negros",
+    "cat": "Tenis",
+    "img": "assets/1000246532.jpg",
+    "price": 4800
+  },
+  {
+    "name": "BOSS polo premium",
+    "cat": "Sudaderas",
+    "img": "assets/1000246534.jpg",
+    "price": 1970
+  },
+  {
+    "name": "BOSS camiseta",
+    "cat": "Playeras",
+    "img": "assets/1000246536.jpg",
+    "price": 1690
+  },
+  {
+    "name": "BOSS sweatshirt azul",
+    "cat": "Sudaderas",
+    "img": "assets/1000246538.jpg",
+    "price": 2590
+  },
+  {
+    "name": "Burberry hoodie negro",
+    "cat": "Sudaderas",
+    "img": "assets/1000246540.jpg",
+    "price": 7500
+  },
+  {
+    "name": "Burberry hoodie",
+    "cat": "Sudaderas",
+    "img": "assets/1000246542.jpg",
+    "price": 7500
+  },
+  {
+    "name": "Karl Lagerfeld Disney",
+    "cat": "Sudaderas",
+    "img": "assets/1000246544.jpg",
+    "price": 2850
+  },
+  {
+    "name": "Sudadera AllSaints",
+    "cat": "Sudaderas",
+    "img": "assets/1000246546.jpg",
+    "price": 1850
+  }
+]
